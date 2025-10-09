@@ -14,6 +14,7 @@ Write custom Python or MATLAB code to visualise results.
 <img width="919" height="799" alt="image" src="https://github.com/user-attachments/assets/5b744b62-e4db-4501-a1d2-73398104d14f" />
 
 1D Nonlinear Simplified Viscous Burgers Equation Results:
+
 0s to 18s
 <img width="1476" height="851" alt="image" src="https://github.com/user-attachments/assets/d652057c-26ee-4214-b76f-dc14d88ce6f0" />
 <img width="1050" height="802" alt="image" src="https://github.com/user-attachments/assets/ad74ace5-5000-40a1-bad5-56612b35a40b" />
